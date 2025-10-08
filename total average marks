@@ -1,0 +1,26 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner scanner = new Scanner(System.in);
+      String name = scanner.next();
+
+      int mark_one = scanner.nextInt();
+      int mark_two = scanner.nextInt();
+      int mark_three = scanner.nextInt();
+      int mark_fourth = scanner.nextInt();
+      int mark_fifth = scanner.nextInt();
+      
+      int total = mark_one + mark_two + mark_three + mark_fourth + mark_fifth;
+
+        
+        double average = total / 5.0;
+        
+        System.out.println("Student Name: " + name);
+        System.out.println("Total Marks: " + total);
+        System.out.printf("Average Marks: %.2f%n", average);
+
+        scanner.close();
+    }
+
+  }
